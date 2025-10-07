@@ -1,0 +1,388 @@
+*{
+ margin : 0;
+padding : 0;
+box-sizing : border-box;
+}
+html,
+body{
+background-color: black;
+width : 100%;
+max-height: 200vh;
+}
+
+header{
+    height: 3rem;
+    color: white;
+  width: 100%;
+  position:fixed;
+  z-index: 22;
+
+}
+nav{
+     margin-left:2% ;
+   margin-right: 2%;
+   width: 100%;
+   display: flex;
+   justify-content:space-between;
+   align-items: center;
+
+}
+nav > h2{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.nav-link{
+    background-color: rgb(15, 13, 13);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 1.5rem;
+    min-width: 5rem;
+      width: 35rem;
+      height: 3rem;
+}
+.nav-link a{
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn{
+    width: 20%;
+  align-items: center;
+    gap: 2rem;
+    justify-content: flex-end
+}
+.btn> i{
+   font-size: 1.5rem;
+}
+.btn button{
+    border-radius: 1.5rem;
+  
+    text-align: center;
+    padding: 0.5rem 1rem;
+    border: 1px solid greenyellow;
+}
+
+
+/* this is main hero scetions */
+
+
+.continer{
+  width: 100%;
+  height: 120vh;
+  color: white;
+
+  background: linear-gradient(to left red ,blue);
+}
+.continer .hero{
+    margin-top: 2%;
+    width: 100%;
+    height: 100%;
+    
+    
+}
+.hero .hedding{
+    margin-top: 2%;
+      margin-left:2% ;
+   margin-right: 2%;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 4.5rem;
+}
+.hedding img{
+    margin-left: 2rem;
+    width: 3rem;
+    height: 3rem;
+    object-fit: cover;
+    padding-bottom: 1rem;
+}
+
+
+
+.hedding-1{
+    margin-top: 2%;
+      margin-left:2% ;
+   margin-right: 2%;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 900;
+    font-size: 4.5rem;
+}
+.hedding-1 img{
+    margin-left: 2rem;
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+     position: absolute;
+     top: 35%;
+    left: 80%;
+}
+.vv{
+    width: 18rem;
+    height: 25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.vv p{
+    font-size: 0.8rem;
+text-align: center;
+width: 70%;
+height: 50%;
+}
+
+
+.card{
+    width: 15.5rem;
+    height: 15.1rem;
+    background-color: rgb(181, 173, 22);
+    border-radius: 50%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.card .round{
+  width: 15rem;
+  height: 15rem;
+  background-color: rgb(0, 0, 0);
+  border-radius: 50%;
+}
+.round-bg{
+     background-color: rgb(8, 8, 8);
+    width: 14.8rem;
+    height: 14.9rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.round .inar-round{
+    
+    background-color: rgb(26, 17, 17);
+    width: 12rem;
+    height: 12rem;
+    border-radius: 50%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.round .inar-round img{
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+}
+.hero-contine{
+    margin-top:2% ;
+    width: 40rem;
+    position: absolute;
+    left: 30%;
+    top: 45%;
+}
+.hero-img{
+    width: 35rem;
+    
+}
+
+
+.arrow{
+    position: absolute;
+    width: 10rem;
+    left: -10%;
+    height: 10rem
+}
+
+.right-contine{
+    position: absolute;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+    right: 0;
+    top: 70%;
+    width: 13rem;
+    height: 50%;
+    background-color: transparent;
+}
+.right-contine .first h1{
+    margin-top: 2%;
+    font-size: 2rem ;
+    font-weight: 800;
+
+}
+.first p{
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 2%;
+}
+.line{
+    background-color: yellow;
+    height: 1px;
+    width: 9rem;
+    margin-top: 8%;
+}
+.right-contine > img{
+    width: 7rem;
+    height: 7rem;
+    margin-top: 5%;
+    background-color: transparent;
+   
+}
+
+/* callback  */
+
+.main-2{
+    width: 100%;
+    height: 6rem;
+    background-color: black;
+    color: white;
+    display: flex;
+    padding-top: 1rem;
+    justify-content: space-between;
+     align-items: center;
+    
+}
+.left-main-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-left: 2%;
+    
+   
+}
+.left-main-2 h5{
+    margin-top: 2%;
+    font-size: 1rem;
+    color: rgb(80, 184, 11);
+    font-weight: 700;
+}
+.left-main-2 h1{
+    margin-top: 2%;
+    font-size: 2rem;
+   font-weight: 900;
+}
+
+.main-2 p{
+    width: 25%;
+    font-size: 1rem;
+    letter-spacing: 0.98px;
+}
+.btn-1{
+    
+    width: 20%;
+    display: flex;
+    gap: 1rem;  align-items: center;
+    justify-content: center;
+}
+.btn-1 button{
+    padding: 0.5rem 0.8rem;
+    background-color: rgb(53, 46, 46);
+  
+    width: 6rem;
+    height: 3rem;
+}
+
+
+
+
+.arrow-img{
+    margin-left:  20rem;
+    width: 8rem;
+}
+
+/* this is card part  */
+
+.card-conitner{
+    width: 100%;
+    height: 20rem;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content:space-evenly ;
+    align-items: center;
+    
+}
+.card-1{
+    width: 15rem;
+    height: 18rem;
+    background-color: rgb(1, 1, 1);
+    box-shadow: 0px 1px 20px whitesmoke;
+    display: flex;
+    flex-direction: column;
+position: relative;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+ .time{
+        position: absolute;
+    top: 2%;
+    left: 63%;
+ }
+
+.time> h6{
+  color: rgb(255, 255, 255);  
+ 
+  
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.time>p{
+     color: rgb(255, 255, 255);  
+  
+  font-size: 1rem;
+  font-weight: 700;
+}
+.card-img-path{
+    background-color: blueviolet;
+    border-radius: 5px;
+    width: 10rem;
+  clip-path: polygon(0 0, 0 88%, 25% 89%, 25% 100%, 100% 100%, 100% 15%, 84% 15%, 74% 14%, 63% 7%, 50% 0, 27% 0);
+    height: 14rem;
+}
+.img-mt >img{
+   width: 15rem;
+    height: 15rem;
+    object-fit: cover;
+}
+.b{
+    background-color: chocolate;
+}
+.y{
+    background-color: brown;
+}
+
+.coin{
+  position: absolute;
+  left: 1%;
+  color: white;
+  bottom: 12%;
+}
+.coin h1{
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.card-1 >h1{
+    background-color: orange;
+    position: absolute;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    padding: 0.5rem;
+    left: -10%;
+    top: 15%;
+}
+.full-card>button{
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background-color: rgb(213, 81, 38);
+    width: 2rem;
+    height: 1rem;
+}
